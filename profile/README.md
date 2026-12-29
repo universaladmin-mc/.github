@@ -22,6 +22,7 @@ network and needs no other plugin.
 | [universaladmin-discord](https://github.com/universaladmin-mc/universaladmin-discord) | Admin actions in Discord; as a bot also staff chat both ways, commands and report buttons |
 | [universaladmin-placeholders](https://github.com/universaladmin-mc/universaladmin-placeholders) | Placeholders for PlaceholderAPI, such as the online count without vanished players |
 | [universaladmin-vault](https://github.com/universaladmin-mc/universaladmin-vault) | A player's money and group on the profile; staff give, take and set money |
+| [universaladmin-minimotd](https://github.com/universaladmin-mc/universaladmin-minimotd) | A maintenance text of your own in the server list, with the expected end |
 | [universaladmin-worldguard](https://github.com/universaladmin-mc/universaladmin-worldguard) | WorldGuard's regions in the menu, and why a player can or cannot build somewhere |
 
 You can write your own extension, under any license:
