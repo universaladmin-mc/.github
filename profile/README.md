@@ -1,24 +1,27 @@
-<img src="https://raw.githubusercontent.com/universaladmin-mc/UniversalAdmin/main/assets/icon.png" alt="" width="96" align="right">
+<img src="https://raw.githubusercontent.com/universaladmin-mc/UniversalAdmin/main/assets/icon.png" alt="UniversalAdmin" width="96" align="right">
 
 # UniversalAdmin
 
-The free all-in-one admin plugin for Paper servers. Moderation, reports, staff mode, vanish, player tools, worlds,
-whitelist, maintenance, performance and a full audit log, in clean in-game menus and commands. For a single server or a
-whole Velocity or BungeeCord network, with no dependencies and no paid version.
+UniversalAdmin is a free all-in-one admin plugin for Paper servers. Your team
+looks after players, punishments, reports, the chat, worlds and the server
+itself in one menu, `/admin`, or with commands, and every admin action is in
+one audit log. It runs on a single server or a whole Velocity or BungeeCord
+network and needs no other plugin.
 
-[Download on Modrinth](https://modrinth.com/plugin/universaladmin) ·
+[Download](https://modrinth.com/plugin/universaladmin) ·
 [Documentation](https://universaladmin-mc.github.io/UniversalAdmin/) ·
-[Report a bug or suggest a feature](https://github.com/universaladmin-mc/UniversalAdmin/issues)
+[Bugs and ideas](https://github.com/universaladmin-mc/UniversalAdmin/issues)
 
 ## Repositories
 
-| | |
+| Repository | What it is |
 |---|---|
-| [UniversalAdmin](https://github.com/universaladmin-mc/UniversalAdmin) | The plugin, its proxy plugins and the extension API |
-| [universaladmin-discord](https://github.com/universaladmin-mc/universaladmin-discord) | Admin actions in Discord, two-way staff chat, moderation and reports from Discord |
-| [universaladmin-placeholders](https://github.com/universaladmin-mc/universaladmin-placeholders) | PlaceholderAPI placeholders, such as an online count without vanished players |
-| [universaladmin-voicechat](https://github.com/universaladmin-mc/universaladmin-voicechat) | Simple Voice Chat: voice mutes, silent vanish, a staff voice group |
-| [universaladmin-tab](https://github.com/universaladmin-mc/universaladmin-tab) | TAB: tab list and name tags follow nicks, vanish and staff mode |
+| [UniversalAdmin](https://github.com/universaladmin-mc/UniversalAdmin) | The plugin, its plugins for Velocity and BungeeCord, and the extension API |
+| [universaladmin-tab](https://github.com/universaladmin-mc/universaladmin-tab) | TAB's tab list and name tags follow nicks, vanish and staff mode |
+| [universaladmin-voicechat](https://github.com/universaladmin-mc/universaladmin-voicechat) | Mutes in Simple Voice Chat, silent vanish, a voice group for staff |
+| [universaladmin-discord](https://github.com/universaladmin-mc/universaladmin-discord) | Admin actions in Discord; as a bot also staff chat both ways, commands and report buttons |
+| [universaladmin-placeholders](https://github.com/universaladmin-mc/universaladmin-placeholders) | Placeholders for PlaceholderAPI, such as the online count without vanished players |
+| [universaladmin-vault](https://github.com/universaladmin-mc/universaladmin-vault) | A player's money and group on the profile; staff give, take and set money |
 
-Want to build your own? Extensions add menu pages, commands, actions, settings and texts through a stable, Apache-licensed
-API: [getting started](https://universaladmin-mc.github.io/UniversalAdmin/extensions/getting-started/).
+You can write your own extension, under any license:
+[Writing an extension](https://universaladmin-mc.github.io/UniversalAdmin/extensions/getting-started/)
